@@ -1,0 +1,20 @@
+server:
+  port: 8081   # ← add port here (you can use any free port)
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/moviebookingapp
+    username: root
+    password: mansi1922
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: 12ajd3fh456DA@$^&^HU3456#&78&&*$39012
+  expiration: 3600000
+
